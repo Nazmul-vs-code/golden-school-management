@@ -1,0 +1,86 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+
+:root {
+  color-scheme: light;
+
+  --app-primary: #f97316;
+  --app-primary-hover: #ea580c;
+  --app-text-primary: #171717;
+  --app-text-secondary: #737373;
+  --app-border: #e5e5e5;
+  --app-surface: #fafafa;
+  --app-success: #16a34a;
+  --app-warning: #eab308;
+  --app-danger: #dc2626;
+
+  --background: #ffffff;
+  --foreground: #171717;
+  --surface: #fafafa;
+  --surface-foreground: #171717;
+  --muted: #737373;
+  --border: #e5e5e5;
+  --separator: #e5e5e5;
+  --accent: #f97316;
+  --accent-foreground: #ffffff;
+  --focus: #f97316;
+  --link: #171717;
+  --success: #16a34a;
+  --success-foreground: #ffffff;
+  --warning: #eab308;
+  --warning-foreground: #171717;
+  --danger: #dc2626;
+  --danger-foreground: #ffffff;
+  --field-background: #ffffff;
+  --field-foreground: #171717;
+  --field-placeholder: #737373;
+  --radius: 0.5rem;
+  --field-radius: 0.5rem;
+}
+
+@theme inline {
+  --color-primary: var(--app-primary);
+  --color-primary-hover: var(--app-primary-hover);
+  --color-text-primary: var(--app-text-primary);
+  --color-text-secondary: var(--app-text-secondary);
+  --color-border: var(--app-border);
+  --color-surface: var(--app-surface);
+  --color-success: var(--app-success);
+  --color-warning: var(--app-warning);
+  --color-danger: var(--app-danger);
+  --font-sans: var(--font-roboto);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-roboto), Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--app-primary) 24%, transparent);
+  color: var(--app-text-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
